@@ -49,6 +49,7 @@
 | [0455-assign-cookies](https://github.com/KratwishSagdeo/Leetcodesub/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/KratwishSagdeo/Leetcodesub/tree/master/0485-max-consecutive-ones) |
 | [0494-target-sum](https://github.com/KratwishSagdeo/Leetcodesub/tree/master/0494-target-sum) |
+| [0495-teemo-attacking](https://github.com/KratwishSagdeo/Leetcodesub/tree/master/0495-teemo-attacking) |
 | [0523-continuous-subarray-sum](https://github.com/KratwishSagdeo/Leetcodesub/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/KratwishSagdeo/Leetcodesub/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/KratwishSagdeo/Leetcodesub/tree/master/0560-subarray-sum-equals-k) |
@@ -349,6 +350,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0495-teemo-attacking](https://github.com/KratwishSagdeo/Leetcodesub/tree/master/0495-teemo-attacking) |
 | [1929-concatenation-of-array](https://github.com/KratwishSagdeo/Leetcodesub/tree/master/1929-concatenation-of-array) |
 | [3028-ant-on-the-boundary](https://github.com/KratwishSagdeo/Leetcodesub/tree/master/3028-ant-on-the-boundary) |
 | [3447-clear-digits](https://github.com/KratwishSagdeo/Leetcodesub/tree/master/3447-clear-digits) |
