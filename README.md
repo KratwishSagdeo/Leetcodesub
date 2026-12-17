@@ -97,6 +97,7 @@
 | [3483-alternating-groups-ii](https://github.com/KratwishSagdeo/Leetcodesub/tree/master/3483-alternating-groups-ii) |
 | [3581-the-two-sneaky-numbers-of-digitville](https://github.com/KratwishSagdeo/Leetcodesub/tree/master/3581-the-two-sneaky-numbers-of-digitville) |
 | [3621-minimum-operations-to-make-array-values-equal-to-k](https://github.com/KratwishSagdeo/Leetcodesub/tree/master/3621-minimum-operations-to-make-array-values-equal-to-k) |
+| [3693-climbing-stairs-ii](https://github.com/KratwishSagdeo/Leetcodesub/tree/master/3693-climbing-stairs-ii) |
 ## Binary Search
 |  |
 | ------- |
@@ -199,6 +200,7 @@
 | [1143-longest-common-subsequence](https://github.com/KratwishSagdeo/Leetcodesub/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/KratwishSagdeo/Leetcodesub/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/KratwishSagdeo/Leetcodesub/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [3693-climbing-stairs-ii](https://github.com/KratwishSagdeo/Leetcodesub/tree/master/3693-climbing-stairs-ii) |
 ## Greedy
 |  |
 | ------- |
